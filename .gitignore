@@ -1,0 +1,20 @@
+# PlatformIO 编译输出
+.pio/
+
+# VS Code 配置
+.vscode/
+
+# 编译生成的中间文件
+*.o
+*.lst
+*.sym
+*.map
+*.mem
+*.rel
+*.rst
+*.ihx
+*.lk
+
+# 备份文件
+*.bak
+*~
